@@ -7,7 +7,7 @@ JobZilla is an AI-powered career intelligence and job application assistance pla
 
 Instead of functioning as just another job portal, JobZilla connects candidate capabilities with real-world hiring demand and supports the complete job-seeking lifecycle.
 
-## Project Objectives
+## Project Objective
 
 - Analyse job-market trends, in-demand skills, technologies and experience requirements.
 - Build structured candidate profiles from uploaded resumes.
